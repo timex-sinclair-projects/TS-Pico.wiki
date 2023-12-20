@@ -4,19 +4,19 @@ All TS Pico commands are prefixed with _tpi:_, to signal that a command will fol
 
 ## LOAD: The Basics
 The TS Pico uses the LOAD command to perform the following operations:
-* Load (“mount”) a TAP file
-* Print the contents of the current working directory
-* Print the contents of a mounted TAP file
-* Print the path to the current working directory
+* [Load (“mount”) a TAP file](#load-mount-a-tap-file)
+* [Print the contents of the current working directory](#dir-get-a-directory)
+* [Print the contents of a mounted TAP file](#tapdir-list-files-inside-a-tap)
+* [Print the path to the current working directory](#path-display-the-path)
 
 ## SAVE: Sending Commands
 The TS Pico uses the SAVE command for instructions that aren’t directly related to loading files:
-* Changing the working directory
-* Creating a new subdirectory
-* Deleting a subdirectory
-* Navigate through files in a TAP file
-* Unmounting a TAP file
-* Switch between physical tape and TS Pico
+* [Changing the working directory](#cd-change-working-directory)
+* [Creating a new subdirectory](#md-create-a-subdirectory)
+* [Deleting a subdirectory](#rm-remove-a-subdirectory)
+* [Navigate through files in a TAP file](#ffw-and-rew)
+* [Unmounting a TAP file](#close-unmount-a-tap-file)
+* [Switch between physical tape and TS Pico](#sdcard-use-the-ts-pico)
 
 ***
 
