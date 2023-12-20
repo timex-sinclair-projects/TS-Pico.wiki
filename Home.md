@@ -1,6 +1,6 @@
-TS Pico Documentation
+## TS Pico Documentation
 
-* [General Description and Operation]
+* [General Description and Operation](/timex-sinclair-projects/TS-Pico/wiki/General-Description-and-Operation)
 * Installing the TS Pico
 * Exploring the TS Pico
 * Using the TS Pico
