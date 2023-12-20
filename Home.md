@@ -27,3 +27,19 @@ Loading a program with the TS Pico is a two-step process: first you must load ("
 For instance, to load Frogger, you would type:
 1. LOAD "tpi:frogger.tap" - this command prepares the TAP file for your use (mounts is).
 2. LOAD "" - this command loads the first program within the TAP file.
+
+### Filename and Directory Limitations and Suggestions
+
+#### Filenames
+The Timex/Sinclair has a 10 character limit for filenames. 
+* Ensure any filename (TAP files or the files within them) are 10 characters long or less.
+* Avoid using non-alphanumeric characters. They tend to make typing the filename more difficult.
+* The .tap extension does not count toward the 10 character limit.
+
+#### Directories
+The same 10 character limit applies to directory names.
+
+The TS Pico will display directories as pages of 20 lines. If a directory contains more than 17 files, it will be split across multiple screens. You'll be prompted at the end of each screen if you wish to continue to the next.
+
+* Limit directory names to 10 characters or less
+* Use subdirectories to manage your programs
