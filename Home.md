@@ -7,6 +7,7 @@
 * [LOADing and SAVEing Files](/timex-sinclair-projects/TS-Pico/wiki/LOADing-and-SAVEing-Files)
 * [File and Directory Management](/timex-sinclair-projects/TS-Pico/wiki/File-and-Directory-Management)
 * [Troubleshooting](/timex-sinclair-projects/TS-Pico/wiki/Troubleshooting)
+* [Reporting Issues](#reporting-issues)
 
 ### Quick Start
 
@@ -43,3 +44,9 @@ The TS Pico will display directories as pages of 20 lines. If a directory contai
 
 * Limit directory names to 10 characters or less
 * Use subdirectories to manage your programs
+
+## Reporting Issues
+
+Please report issues, request feature enhancements through the [Issues](/timex-sinclair-projects/TS-Pico/issues) feature.
+
+Include enough detail so we can replicate the issue.
