@@ -8,6 +8,8 @@
 * [File and Directory Management](/timex-sinclair-projects/TS-Pico/wiki/File-and-Directory-Management)
 * [Troubleshooting](/timex-sinclair-projects/TS-Pico/wiki/Troubleshooting)
 * [Reporting Issues](#reporting-issues)
+* [ZX Spectrum Mode](/timex-sinclair-projects/TS-Pico/wiki/ZX-Spectrum-Mode)
+* [SD Card][/timex-sinclair-projects/TS-Pico/wiki/SD-Card
 
 ### Quick Start
 
