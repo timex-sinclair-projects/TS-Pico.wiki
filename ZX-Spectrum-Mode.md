@@ -3,7 +3,7 @@ The TS-Pico includes a [TS2048](https://en.wikipedia.org/wiki/Timex_Computer_204
 There's not a lot of free space in the TC2048 ROM, so it has not been customized with TPI commands like the TS 2068 ROM.
 
 ### Precaution
-Make sure your DCK/ROM configuration is the default: DCK Slot 0, ROM Slot 1. This is the default state if you have not modified config.ini, or issued SAVE "tpi:memboot" or "tpi.memdock" commands.
+Make sure your DCK/ROM configuration is the default: DCK Slot 0, ROM Slot 1. If you have not modified config.ini, or issued SAVE "tpi:memboot" or "tpi.memdock" commands, you'll be fine.
 
 ## Mount a TAP file (optional)
 
